@@ -1,0 +1,12 @@
+[project]
+name = 'sortwords-cli'
+version = '0.1.0'
+description = 'Sort words by length and then alphabetically.'
+readme = 'README.md'
+requires-python = '>=3.9'
+authors = [{ name = 'Cole Hayes' }]
+license = { text = 'MIT' }
+dependencies = []
+
+[project.scripts]
+sortwords = 'sortwords:main'
